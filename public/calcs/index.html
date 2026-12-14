@@ -1,0 +1,68 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Calculators</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Google Font: Source Sans Pro -->
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700,700i&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/assets/normalize.css" media="screen, projection" />
+    <link rel="stylesheet" href="/assets/calcs.css" media="screen, projection" />
+
+    <link href="https://zirk.us/@darby3" rel="me">
+</head>
+
+<body class="home">
+
+    <main>
+        <header>
+            <h1>Calculators</h1>
+        </header>
+
+        <article>
+            <h2>200m track, laps to miles</h2>
+            <form action="">
+                <div>
+                    <label for="lane">Choose a lane:</label>
+
+                    <select id="lane">
+                        <option value="">Select:</option>
+                        <option value="200.00">1 (200.00m)</option>
+                        <option value="203.84">2 (203.84m)</option>
+                        <option value="207.67">3 (207.67m)</option>
+                        <option value="211.51">4 (211.51m)</option>
+                        <option value="215.34">5 (215.34m)</option>
+                        <option value="219.18">6 (219.18m)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="laps">Laps:</label>
+
+                    <input type="number" id="laps" name="laps" min="1" max="100" step="0.25" value="1" />
+                </div>
+
+                <div>
+                    <button id="calcMiles" type="button">Calculate</button>
+                </div>
+
+                <div>
+                    <label for="result">Miles:</label>
+                    <output id="result" for="lane laps"></output>
+                </div>
+            </form>
+        </article>
+    </main>
+
+    <!-- Scripts -->
+    <script type="module" src="/assets/calcs.js"></script>
+
+</body>
+
+</html>
