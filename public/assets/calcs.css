@@ -73,6 +73,12 @@ h4 {
   color: var(--weird);
 }
 
+body main {
+  margin-block: 2rem 4rem;
+  margin-inline: auto;
+  max-width: 1024px;
+  width: calc(100% - 2 * 2rem);;
+}
 
 p {
   font-size: 2rem;
@@ -107,16 +113,6 @@ form {
 body {
   background-color: var(--bg);
   color: var(--text);
-}
-
-body main {
-  margin-block: 2rem 4rem;
-  max-width: 1024px;
-  width: 100%;
-  margin-inline: auto;
-  display: flex;
-  flex-flow: column nowrap;
-  gap: 3.5rem;
 }
 
 /**
